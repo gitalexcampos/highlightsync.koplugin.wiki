@@ -23,7 +23,7 @@ This plugin allows you to synchronize your highlights, notes, and reading progre
 ### 🔧 Troubleshooting & FAQ
 If you are facing issues, check the guides below:
 
-* **[[Troubleshooting: Non-Touch Devices (Kindle 3 / Keyboard)]]** 👈 *(Solution for devices without touchscreen)*
+* **[Troubleshooting: Non-Touch Devices (Kindle 3 / Keyboard)](https://github.com/gitalexcampos/highlightsync.koplugin/wiki/Troubleshooting:-Non%E2%80%90Touch-Devices-(Kindle-3---Keyboard))** 👈 *(Solution for devices without touchscreen)*
 
 
 ---
