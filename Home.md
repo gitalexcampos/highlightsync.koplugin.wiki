@@ -33,7 +33,7 @@ Inside that block, locate the ["url"] field inside ["sync_server"] and edit it m
 
 It should look like this:
 
-`["highlight_sync"] = {
+["highlight_sync"] = {
         ["is_enabled"] = true,
         ["sync_server"] = {
             ["address"] = "https://app.koofr.net/dav/Koofr",
@@ -41,11 +41,11 @@ It should look like this:
             ["password"] = "YOUR_PASSWORD_HERE",
             ["type"] = "webdav",
             ["username"] = "your_email@example.com",
-            
+     
             -- EDIT THIS LINE BELOW WITH YOUR FOLDER PATH:
             ["url"] = "Books/Highlights", 
         },
-    },`
+    },
 
 Note: Ensure you keep the straight quotes "" around the path and the comma , at the end of the line.
 
