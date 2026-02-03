@@ -1,57 +1,35 @@
-# 🔧 Troubleshooting: Non-Touch Devices (Kindle 3 / Keyboard)
+# 📖 KOReader Highlight Sync Wiki
 
-If you are using a device without a touchscreen (like the Kindle 3 Keyboard), you might find it difficult to trigger the "Long Press" gesture required to select the synchronization folder via the UI.
-
-Here are two solutions to fix this:
-
-## Method 1: The Hardware Button (Easier)
-
-KOReader often maps the "Long Press" gesture to physical buttons on older devices.
-
-1. Open the File Browser in KOReader.
-2. Navigate to the folder you want to use for sync.
-3. Instead of quickly clicking the central button (Select/Enter), **press and hold it down for 1-2 seconds**.
-4. This should trigger the context menu, allowing you to select the folder.
+Welcome to the official documentation for the **KOReader Highlight Sync** plugin.
+This plugin allows you to synchronize your highlights, notes, and reading progress across multiple devices (Kindle, Kobo, Android, Linux) using WebDAV.
 
 ---
 
-## Method 2: Manual Configuration (Failsafe)
+## ✨ Key Features
 
-If the button method does not work, you can manually define the folder path by editing the main configuration file.
+* **🛡️ Conflict-free Merging:** Freely highlight offline on multiple devices. When you reconnect, changes are intelligently merged, never overwritten.
+* **🔄 Manual Sync:** Sync Highlights, Notes, and Bookmarks on demand.
+* **☁️ Cloud Support:** Native support for WebDAV (Nextcloud, Koofr) and Dropbox.
+* **⚡ Lightweight:** Minimal impact on device performance.
 
-> **⚠️ Warning:** Be careful when editing Lua files. Missing a comma or a quote can prevent KOReader from starting. We recommend using a code editor like **Notepad++** or **VS Code** (not the default Windows Notepad).
+---
 
-### Steps:
+## 📚 Documentation
 
-1. Connect your Kindle to your PC via USB.
-2. Navigate to the `koreader/settings/` folder on the device storage.
-3. Open the file named `settings.reader.lua`.
-4. Press `Ctrl+F` and search for the block: `["highlight_sync"]`.
-5. Inside that block, locate the `["url"]` field inside the `["sync_server"]` table.
+### 🚀 Getting Started
+* [[Installation Guide]] *(https://www.youtube.com/watch?v=bdOiNFccKWU&themeRefresh=1)*
 
-It should look like the structure below. **You only need to edit the `["url"]` line:**
 
-```lua
-    ["highlight_sync"] = {
-        ["is_enabled"] = true,
-        ["sync_server"] = {
-            ["address"] = "[https://app.koofr.net/dav/koofr](https://app.koofr.net/dav/koofr)",
-            ["name"] = "koofr",
-            ["password"] = "YOUR_PASSWORD",
-            ["type"] = "webdav",
-            ["username"] = "your_email@example.com",
-            
-            -- 👇 EDIT THIS LINE WITH YOUR DESIRED FOLDER PATH
-            ["url"] = "Books/Highlights", 
-        },
-    },
-```
+### 🔧 Troubleshooting & FAQ
+If you are facing issues, check the guides below:
 
-Important Notes:
-Path Format: Ensure you use standard slashes /.
+* **[[Troubleshooting: Non-Touch Devices (Kindle 3 / Keyboard)]]** 👈 *(Solution for devices without touchscreen)*
 
-Syntax: Keep the double quotes "" around the path.
 
-Comma: Do not forget the comma , at the end of the line.
+---
 
-Final Step: Save the file and restart your Kindle/KOReader for the changes to take effect.
+## ❤️ Support the Project
+If you find this plugin useful, consider starring the repository or reporting issues to help us improve!
+
+* [View Source Code](https://github.com/SEU_USUARIO/SEU_REPOSITORIO)
+* [Report an Issue](https://github.com/SEU_USUARIO/SEU_REPOSITORIO/issues)
